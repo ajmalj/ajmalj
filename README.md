@@ -40,6 +40,10 @@ _Tools & databases_
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Devin-1A1A1A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
 </p>
 
 <a href="https://app.daily.dev/ajmalj"><img src="https://api.daily.dev/devcards/v2/McnSieUyS.png?type=default&r=fkh" width="356" alt="Mohammed Ajmal's Dev Card"/></a>
