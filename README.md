@@ -9,7 +9,7 @@ Odoo Techno-Functional Consultant with **11+ years** of experience in Odoo techn
 - 💼 Lead Software Engineer at **PIT Solutions**
 - 🎓 **Odoo 19 Certified** Functional Consultant
 - 📍 Based in Kollam, Kerala, India
-- 🧩 Experienced across Odoo Community and Enterprise, including Odoo.sh
+- 🧩 Experienced with Odoo versions 8 through 20 (Community, Enterprise, and Odoo.sh)
 
 **Experience**
 
@@ -46,4 +46,4 @@ _Tools & databases_
 
 **Contact Me**
 
-[<img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" />](https://github.com/ajmalj) [<img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />](https://twitter.com/4ajmal) [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ajmalj) [<img alt="Website" src="https://img.shields.io/badge/Website-ajmalj.github.io-0B1437?style=for-the-badge&logo=googlechrome&logoColor=white" />](https://ajmalj.github.io)
+[<img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" />](https://github.com/ajmalj) [<img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />](https://twitter.com/4ajmal) [<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/ajmalj)
